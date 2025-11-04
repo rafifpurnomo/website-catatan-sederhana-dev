@@ -1,4 +1,122 @@
-# Release Notes
+# Release Notes - Catatan Sederhana
+
+## [v1.1.0] - 2025-11-04 - Testing Implementation
+
+### 🧪 Added - PHPUnit Testing & CI/CD
+**Dikerjakan oleh: Rafif Purnomo, Dana, Zidan, Amar, Irji**
+
+#### Testing Infrastructure
+- ✅ Implemented PHPUnit testing framework
+- ✅ Added GitHub Actions CI/CD workflow (`.github/workflows/tests.yml`)
+- ✅ Created comprehensive unit tests (`tests/Unit/CatatanModelTest.php`)
+- ✅ Created comprehensive feature tests (`tests/Feature/CatatanFeatureTest.php`)
+- ✅ Added test coverage requirement (minimum 80%)
+
+#### Test Cases Added (Total: 15 tests)
+**Unit Tests - CatatanModelTest.php:**
+1. `test_catatan_model_can_be_created` - Tested by Rafif
+2. `test_catatan_has_fillable_attributes` - Tested by Dana
+3. `test_catatan_uses_correct_table` - Tested by Zidan
+4. `test_catatan_can_be_updated` - Tested by Amar
+5. `test_catatan_can_be_deleted` - Tested by Irji
+6. `test_catatan_judul_is_required` - Tested by Rafif
+
+**Feature Tests - CatatanFeatureTest.php:**
+1. `test_homepage_can_be_accessed` - Tested by Dana
+2. `test_can_create_new_catatan` - Tested by Zidan
+3. `test_can_read_all_catatan` - Tested by Amar
+4. `test_can_update_catatan` - Tested by Irji
+5. `test_can_delete_catatan` - Tested by Rafif
+6. `test_catatan_has_timestamps` - Tested by Dana
+7. `test_can_search_catatan_by_judul` - Tested by Zidan
+8. `test_can_create_multiple_catatan` - Tested by Amar
+9. `test_catatan_can_be_ordered_by_date` - Tested by Irji
+
+#### Documentation
+- ✅ Created `TESTING.md` - Comprehensive testing documentation
+- ✅ Created `TESTING_COMMANDS.md` - Quick command reference
+- ✅ Updated `README.md` - Added testing badges and info
+- ✅ Updated `DOKUMENTASI_KELOMPOK.md` - Added testing section
+
+#### CI/CD Features
+- ✅ Automated testing on push to `main` and `develop` branches
+- ✅ Automated testing on pull requests
+- ✅ Matrix testing on PHP 8.2 and 8.3
+- ✅ Separate test runs for Unit and Feature suites
+- ✅ Test artifacts upload
+- ✅ Team member attribution in workflow
+
+#### Composer Scripts
+- ✅ `composer test` - Run all tests
+- ✅ `composer test:unit` - Run unit tests only
+- ✅ `composer test:feature` - Run feature tests only
+- ✅ `composer test:coverage` - Run tests with coverage report
+
+---
+
+## [v1.0.0] - 2025-11-03 - Initial Release
+
+### 🎉 Initial Application Development
+**Dikerjakan oleh: Rafif, Amar, Zidan, Dana, Irji**
+
+#### Database & Models (Rafif)
+- ✅ Created `catatan` table migration
+- ✅ Created `Catatan` model with fillable attributes
+- ✅ Setup database relationships and configurations
+
+#### Routing (Rafif)
+- ✅ Implemented resource routes for CRUD operations
+- ✅ Setup homepage redirect to catatan index
+
+#### READ Features (Amar)
+- ✅ Implemented `index()` method - List all catatan
+- ✅ Implemented `show()` method - View single catatan
+- ✅ Created `index.blade.php` view
+- ✅ Created `show.blade.php` view
+- ✅ Added modern card-based UI design
+
+#### CREATE Features (Zidan)
+- ✅ Implemented `create()` method - Show create form
+- ✅ Implemented `store()` method - Save new catatan
+- ✅ Created `create.blade.php` view
+- ✅ Added input validation
+
+#### UPDATE Features (Dana)
+- ✅ Implemented `edit()` method - Show edit form
+- ✅ Implemented `update()` method - Update catatan
+- ✅ Created `edit.blade.php` view
+- ✅ Pre-filled form with existing data
+
+#### DELETE Features (Irji)
+- ✅ Implemented `destroy()` method - Delete catatan
+- ✅ Added confirmation dialog
+- ✅ Success message on deletion
+
+#### UI/UX Enhancements
+- ✅ Modern purple gradient theme
+- ✅ Responsive card-based layout
+- ✅ Hover effects and animations
+- ✅ Success/error message displays
+- ✅ Clean and intuitive navigation
+
+#### Documentation
+- ✅ Created `DOKUMENTASI_KELOMPOK.md`
+- ✅ Created `README.md`
+- ✅ Detailed task distribution documentation
+
+---
+
+## Testing Team Credits
+All automated testing implemented by:
+- **Rafif Purnomo**
+- **Dana**
+- **Zidan**
+- **Amar**
+- **Irji**
+
+---
+
+# Laravel Framework Release Notes
 
 ## [Unreleased](https://github.com/laravel/laravel/compare/v12.9.0...12.x)
 

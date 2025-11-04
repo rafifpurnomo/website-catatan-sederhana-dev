@@ -250,12 +250,85 @@ catatan-sederhana-dev/
 
 ---
 
+## 🧪 Testing & Quality Assurance
+
+### PHPUnit Testing Implementation
+Semua anggota tim berkontribusi dalam pembuatan automated testing menggunakan **PHPUnit**.
+
+**Testing Team:**
+- **Rafif Purnomo** - Unit & Feature Tests
+- **Dana** - Unit & Feature Tests
+- **Zidan** - Unit & Feature Tests
+- **Amar** - Unit & Feature Tests
+- **Irji** - Unit & Feature Tests
+
+### Test Coverage
+
+#### Unit Tests (`tests/Unit/CatatanModelTest.php`)
+- ✅ Model creation test (Rafif)
+- ✅ Fillable attributes test (Dana)
+- ✅ Table name validation (Zidan)
+- ✅ Update functionality test (Amar)
+- ✅ Delete functionality test (Irji)
+- ✅ Required field validation (Rafif)
+
+#### Feature Tests (`tests/Feature/CatatanFeatureTest.php`)
+- ✅ Homepage access test (Dana)
+- ✅ Create new catatan test (Zidan)
+- ✅ Read all catatan test (Amar)
+- ✅ Update catatan test (Irji)
+- ✅ Delete catatan test (Rafif)
+- ✅ Timestamps test (Dana)
+- ✅ Search functionality test (Zidan)
+- ✅ Multiple creation test (Amar)
+- ✅ Ordering test (Irji)
+
+### CI/CD dengan GitHub Actions
+
+**Workflow File:** `.github/workflows/tests.yml`
+
+**Automated Testing pada:**
+- Push ke branch `main` atau `develop`
+- Pull Request ke branch `main` atau `develop`
+
+**Testing Matrix:**
+- PHP Versions: 8.2, 8.3
+- Test Suites: Unit, Feature
+- Total Kombinasi: 4 test runs
+
+**Quality Requirements:**
+- ✅ All tests must pass
+- ✅ Minimum 80% code coverage
+- ✅ No errors on all PHP versions
+
+### Menjalankan Tests
+
+```bash
+# Semua tests
+php artisan test
+
+# Unit tests saja
+php artisan test --testsuite=Unit
+
+# Feature tests saja
+php artisan test --testsuite=Feature
+
+# Dengan coverage report
+php artisan test --coverage --min=80
+```
+
+📖 **Dokumentasi Testing Lengkap:** [TESTING.md](TESTING.md)
+
+---
+
 ## 🎓 Teknologi yang Digunakan
 
 - **Framework:** Laravel 12.x
 - **Database:** MySQL
 - **Frontend:** Blade Templates + Custom CSS
 - **Backend:** PHP 8.x
+- **Testing:** PHPUnit
+- **CI/CD:** GitHub Actions
 - **Design:** Custom CSS (No framework dependencies)
 
 ---
@@ -282,4 +355,5 @@ Mengelola penghapusan data dengan konfirmasi keamanan.
 **🎉 Project Selesai Dikerjakan oleh Kelompok:**
 **Rafif, Amar, Zidan, Dana, Irji**
 
-**📅 Tanggal:** 3 November 2025
+**📅 Tanggal Pengembangan:** 3 November 2025  
+**📅 Tanggal Testing Implementation:** 4 November 2025
